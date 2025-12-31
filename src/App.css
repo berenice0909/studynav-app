@@ -1,0 +1,54 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+#map-container { /* Targets the div with id="map-container" that we created in MapView */
+  height: 400px; /* Gives the map a physical height so it can actually be seen on the page */
+  width: 100%; /* Makes the map container stretch the full width of its parent */
+  border: 2px dashed #ccc; /* Adds a visible dashed border so we can see the map area clearly */
+  margin-top: 2rem; /* Pushes the map down slightly so it’s not glued to the heading */
+  display: flex; /* Enables flexbox so we can easily center placeholder content */
+  align-items: center; /* Vertically centers the placeholder text inside the map container */
+  justify-content: center; /* Horizontally centers the placeholder text inside the map container */
+  color: #666; /* Makes the placeholder text a softer gray */
+  font-size: 1.2rem; /* Increases text size so “Map goes here” is readable */
+}
