@@ -1,3 +1,25 @@
+## CHANGE: Session Data Model (v1)
+
+A study session represents a single, temporary study activity.
+This is the minimal data stored for a session in v1.
+
+Fields:
+- description: string  
+  Short text describing what is being studied.
+
+- durationMinutes: number  
+  Length of the session in minutes.
+
+- latitude: number  
+  Latitude of the session location.
+
+- longitude: number  
+  Longitude of the session location.
+
+- createdAt: timestamp  
+  Time the session was created (used later for expiration).
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

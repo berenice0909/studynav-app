@@ -3,6 +3,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 import MapView from './MapView' // Imports our MapView component so App.tsx can render it on the page
+import CreateSessionForm from "./components/CreateSessionForm"; //  Import the CreateSessionForm component
 
 
 function App() {
@@ -19,6 +20,9 @@ function App() {
         </a>
       </div>
       <h1>StudyNav</h1>{/* Big heading shown at the top of the page */}
+
+      <CreateSessionForm />   {/* Render the Create Session form placeholder */}
+
       <MapView /> {/* Renders the MapView component here, which inserts the map placeholder into the page. -Bear */}
 
       <div className="card">
